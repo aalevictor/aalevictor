@@ -1,223 +1,268 @@
- <div align="center">
+&#x20;\<div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:101827,50:25215B,100:111827&height=180&section=header&text=Victor%20Abreu&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Senior%20Software%20Engineer%20%7C%20Backend%20%26%20Full%20Stack&descSize=16&descAlignY=62&animation=fadeIn" />
+\<img width="100%" src="[https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,45:211D49,100:171D2B&height=190&section=header&text=Victor%20Abreu&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=Senior%20Software%20Engineer%20%7C%20Backend%20%26%20Full%20Stack&descSize=16&descColor=B9ACFF&descAlignY=62](https://capsule-render.vercel.app/api?type=rect\&color=0:0D1117,45:211D49,100:171D2B\&height=190\&section=header\&text=Victor%20Abreu\&fontSize=52\&fontColor=FFFFFF\&fontAlignY=38\&desc=Senior%20Software%20Engineer%20%7C%20Backend%20%26%20Full%20Stack\&descSize=16\&descColor=B9ACFF\&descAlignY=62)" />
 
-**Building reliable software solutions from ideas to production.**
+\<br/>
 
-<br/>
+**Building software that turns complex requirements into practical solutions.**
 
-<a href="https://victorabreu.dev">
-  <img src="https://img.shields.io/badge/PORTFOLIO-635BFF?style=for-the-badge&logo=googlechrome&logoColor=white" />
-</a>
-<a href="https://github.com/aalevictor">
-  <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
+\<br/>
 
-📍 São Paulo, Brazil · Planning to relocate to Zaragoza, Spain in early 2028
+\<a href="[https://victorabreu.dev](https://victorabreu.dev)">
+&#x20; \<img src="[https://img.shields.io/badge/PORTFOLIO-635BFF?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/PORTFOLIO-635BFF?style=for-the-badge\&logo=googlechrome\&logoColor=white)" alt="Portfolio"/>
+\</a>
+\<a href="[https://github.com/aalevictor](https://github.com/aalevictor)">
+&#x20; \<img src="[https://img.shields.io/badge/GITHUB-25243A?style=for-the-badge&logo=github&logoColor=B9ACFF](https://img.shields.io/badge/GITHUB-25243A?style=for-the-badge\&logo=github\&logoColor=B9ACFF)" alt="GitHub"/>
+\</a>
+\<a href="[https://www.linkedin.com/](https://www.linkedin.com/)">
+&#x20; \<img src="[https://img.shields.io/badge/LINKEDIN-25243A?style=for-the-badge&logo=linkedin&logoColor=B9ACFF](https://img.shields.io/badge/LINKEDIN-25243A?style=for-the-badge\&logo=linkedin\&logoColor=B9ACFF)" alt="LinkedIn"/>
+\</a>
 
-</div>
+\<br/>\<br/>
+
+\<sub>📍 São Paulo, Brazil · Planning to relocate to Zaragoza, Spain in early 2028\</sub>
+
+\</div>
 
 ---
 
-<table>
-<tr>
-<td width="65%" valign="top">
+\<table>
+\<tr>
+\<td width="62%" valign="top">
 
-## 💻 `$ whoami`
+### \<img src="[https://img.shields.io/badge/01-635BFF?style=flat-square](https://img.shields.io/badge/01-635BFF?style=flat-square)" /> ABOUT ME
 
 I'm a Senior Software Engineer with professional experience since 2017, focused on backend engineering and full-stack application development.
 
-I enjoy turning complex business requirements into practical software solutions — from understanding the problem and defining the technical approach to building, testing, and delivering applications to production.
+I turn business requirements into reliable software solutions, working across the development lifecycle — from understanding the problem and defining technical approaches to implementation, testing, and production.
 
-Throughout my career, I've worked on enterprise applications, public-sector platforms, business automation systems, and independent software products.
+My experience includes enterprise applications, public-sector platforms, business automation systems, and independent software products.
 
-</td>
-<td width="35%" valign="top">
+\</td>
+\<td width="38%" valign="top">
 
-### What I bring to a project
+### WHAT I BRING
 
-- End-to-end software development.
-- Backend engineering and API design.
-- Full-stack application development.
-- Technical decision-making.
-- Code reviews and technical leadership.
-- Developer mentoring.
-- AI-assisted development workflows.
+- Backend engineering
+- Full-stack development
+- API design & integration
+- Technical decision-making
+- Code reviews
+- Technical leadership
+- Developer mentoring
+- AI-assisted development
 
-</td>
-</tr>
-</table>
-
----
-
-## ⚙️ `$ tech-stack`
-
-<div align="center">
-
-**Backend & Languages**
-
-<img src="https://skillicons.dev/icons?i=nodejs,ts,nestjs,python,django,php&theme=dark" />
-
-<br/><br/>
-
-**Frontend**
-
-<img src="https://skillicons.dev/icons?i=react,nextjs,js,html,css&theme=dark" />
-
-<br/><br/>
-
-**Tools & Workflow**
-
-<img src="https://skillicons.dev/icons?i=git,github&theme=dark" />
-
-<br/>
-
-`REST APIs` · `SOAP APIs` · `SQL` · `AI Coding Agents` · `MCP` · `Agent Skills`
-
-</div>
+\</td>
+\</tr>
+\</table>
 
 ---
 
-## 🚀 `$ featured-projects`
+\<div align="center">
 
-A selection of professional systems and independent products I've contributed to.
+### \<img src="[https://img.shields.io/badge/02-635BFF?style=flat-square](https://img.shields.io/badge/02-635BFF?style=flat-square)" /> TECHNOLOGY STACK
 
-<table>
-<tr>
-<td width="50%" valign="top">
+*Tools and technologies used across my professional experience.*
 
-### 01. Outorga Onerosa
+\</div>
+
+\<table>
+\<tr>
+\<td width="33%" valign="top">
+
+**BACKEND**
+
+\<img src="[https://skillicons.dev/icons?i=nodejs,ts,nestjs,python,django,php&theme=dark](https://skillicons.dev/icons?i=nodejs,ts,nestjs,python,django,php\&theme=dark)" />
+
+\</td>
+\<td width="33%" valign="top">
+
+**FRONTEND**
+
+\<img src="[https://skillicons.dev/icons?i=react,nextjs,js,html,css&theme=dark](https://skillicons.dev/icons?i=react,nextjs,js,html,css\&theme=dark)" />
+
+\</td>
+\<td width="33%" valign="top">
+
+**DATABASES & TOOLS**
+
+\<img src="[https://skillicons.dev/icons?i=postgres,mysql,mongodb,git,github,docker&theme=dark](https://skillicons.dev/icons?i=postgres,mysql,mongodb,git,github,docker\&theme=dark)" />
+
+\</td>
+\</tr>
+\</table>
+
+\<div align="center">
+
+`REST APIs` · `SOAP APIs` · `SQL` · `MCP` · `AI Coding Agents` · `Agent Skills`
+
+\</div>
+
+---
+
+\<div align="center">
+
+### \<img src="[https://img.shields.io/badge/03-635BFF?style=flat-square](https://img.shields.io/badge/03-635BFF?style=flat-square)" /> SELECTED PROJECTS
+
+*Some of the systems and products I've contributed to.*
+
+\</div>
+
+\<table>
+\<tr>
+\<td width="50%" valign="top">
+
+\<img src="[https://img.shields.io/badge/01-PUBLIC%20SECTOR-28234F?style=flat-square&labelColor=635BFF](https://img.shields.io/badge/01-PUBLIC%20SECTOR-28234F?style=flat-square\&labelColor=635BFF)" />
+
+### Outorga Onerosa
 
 **Municipal Management Platform**
 
 A platform developed from scratch for a municipal urban planning and licensing department.
 
-Automates financial calculations associated with additional building rights and supports administrative workflows, process management, and payment tracking.
+Automates financial calculations associated with additional building rights and supports process management and payment tracking.
 
-**Contribution:** End-to-end development, from requirements to production.
+**My role:** End-to-end development, from requirements and technical decisions to production.
 
-</td>
-<td width="50%" valign="top">
+\</td>
+\<td width="50%" valign="top">
 
-### 02. Urban Furniture Competition
+\<img src="[https://img.shields.io/badge/02-PUBLIC%20SECTOR-28234F?style=flat-square&labelColor=635BFF](https://img.shields.io/badge/02-PUBLIC%20SECTOR-28234F?style=flat-square\&labelColor=635BFF)" />
+
+### Urban Furniture Competition
 
 **Digital Public-Sector Platform**
 
-A digital platform supporting a municipal urban furniture competition, bringing its processes and workflows into a centralized application.
+A digital platform supporting the municipal urban furniture competition, centralizing its processes and workflows.
 
-**Contribution:** Full-stack development and implementation of platform features.
+**My role:** Contribution to the development and implementation of platform features.
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+\</td>
+\</tr>
+\<tr>
+\<td width="50%" valign="top">
 
-### 03. Municipal Elections
+\<img src="[https://img.shields.io/badge/03-PUBLIC%20SECTOR-28234F?style=flat-square&labelColor=635BFF](https://img.shields.io/badge/03-PUBLIC%20SECTOR-28234F?style=flat-square\&labelColor=635BFF)" />
+
+### Municipal Elections
 
 **Election Management Systems**
 
 Web platforms supporting municipal council election processes, including AIU and OUCAB.
 
-**Contribution:** Software development and implementation of application features.
+**My role:** Contribution to software development and application features.
 
-</td>
-<td width="50%" valign="top">
+\</td>
+\<td width="50%" valign="top">
 
-### 04. Cithara
+\<img src="[https://img.shields.io/badge/04-INDEPENDENT%20PRODUCT-28234F?style=flat-square&labelColor=635BFF](https://img.shields.io/badge/04-INDEPENDENT%20PRODUCT-28234F?style=flat-square\&labelColor=635BFF)" />
 
-**Independent SaaS Product**
+### Cithara
 
-A product designed to help worship music teams organize songs, chord charts, and service-related activities.
+**SaaS · Music Ministry Management**
 
-**Focus:** Product development, backend and frontend implementation, and user-oriented features.
+A product designed to help worship music teams organize events, schedules, songs, and chord charts.
 
-</td>
-</tr>
-</table>
+**Focus:** Product development, application features, and user experience.
 
-<div align="center">
+\<a href="[https://victorabreu.dev](https://victorabreu.dev)">Explore the project on my portfolio →\</a>
 
-<a href="https://victorabreu.dev">
-  <img src="https://img.shields.io/badge/EXPLORE%20MORE%20PROJECTS-635BFF?style=for-the-badge&logo=googlechrome&logoColor=white" />
-</a>
+\</td>
+\</tr>
+\</table>
 
-</div>
+\<div align="center">
 
----
+\<a href="[https://victorabreu.dev](https://victorabreu.dev)">
+&#x20; \<img src="[https://img.shields.io/badge/DISCOVER%20MORE-635BFF?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/DISCOVER%20MORE-635BFF?style=for-the-badge\&logo=googlechrome\&logoColor=white)" alt="Discover more projects"/>
+\</a>
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-## 💼 `$ experience`
-
-**SMUL**  
-Senior Full-Stack Developer  
-`2023 – Present`
-
-**Estrela10**  
-Full-Stack Developer  
-`2023`
-
-**HAPOLO**  
-Full-Stack Developer  
-`2022`
-
-**LIT**  
-Full-Stack Developer  
-`2017 – 2021`
-
-</td>
-<td width="50%" valign="top">
-
-## 🎓 `$ education`
-
-- Systems Analysis and Development — Bachelor's degree.
-- Information Technology — Technical Diploma.
-- Data Engineering — Postgraduate studies in progress.
-
-</td>
-</tr>
-</table>
+\</div>
 
 ---
 
-## 🌱 `$ currently-exploring`
+\<table>
+\<tr>
+\<td width="55%" valign="top">
 
-<div align="center">
+### \<img src="[https://img.shields.io/badge/04-635BFF?style=flat-square](https://img.shields.io/badge/04-635BFF?style=flat-square)" /> EXPERIENCE
 
-`Software Architecture`　`Backend Engineering`　`Data Engineering`
+**SMUL**
+Senior Full-Stack Developer
+`Aug 2023 – Present`
 
-`AI-powered Applications`　`AI-assisted Development`
+**Estrela10**
+Full-Stack Developer
+`Feb 2023 – May 2023`
 
-</div>
+**HAPOLO**
+Full-Stack Developer
+`Jan 2022 – Sep 2022`
+
+**LIT Inteligência e Tecnologia**
+Full-Stack Developer
+`Feb 2017 – Aug 2021`
+
+\</td>
+\<td width="45%" valign="top">
+
+### \<img src="[https://img.shields.io/badge/05-635BFF?style=flat-square](https://img.shields.io/badge/05-635BFF?style=flat-square)" /> EDUCATION
+
+**Systems Analysis and Development**
+Bachelor's degree
+
+**Information Technology**
+Technical Diploma
+
+**Data Engineering**
+Postgraduate studies · In progress
+
+\<br/>
+
+### LANGUAGES
+
+- Portuguese — Native
+- English — Fluent
+- Spanish — Intermediate
+
+\</td>
+\</tr>
+\</table>
 
 ---
 
-<div align="center">
+\<div align="center">
 
-## 🤝 Let's Connect
+### \<img src="[https://img.shields.io/badge/06-635BFF?style=flat-square](https://img.shields.io/badge/06-635BFF?style=flat-square)" /> CURRENT FOCUS
 
-Open to connecting with engineers, technical leaders, and companies building meaningful software products.
+`Software Architecture`　`Backend Engineering`
 
-<br/>
+`Data Engineering`　`AI-powered Applications`
 
-<a href="https://victorabreu.dev">
-  <img src="https://img.shields.io/badge/Portfolio-victorabreu.dev-635BFF?style=flat-square&logo=googlechrome&logoColor=white" />
-</a>
-<a href="https://github.com/aalevictor">
-  <img src="https://img.shields.io/badge/GitHub-aalevictor-181717?style=flat-square&logo=github&logoColor=white" />
-</a>
+`AI-assisted Software Development`
 
-<br/><br/>
+\<br/>
 
-<img src="https://komarev.com/ghpvc/?username=aalevictor&style=flat-square&color=635BFF&label=PROFILE+VIEWS" />
+---
 
-<br/>
+### LET'S CONNECT
 
-<sub>Some professional projects are proprietary. Their descriptions are limited to information that can be publicly shared; source code and confidential institutional details are not included.</sub>
+**Interested in building useful, reliable, and meaningful software.**
 
-</div>
+\<br/>
+
+\<a href="[https://victorabreu.dev](https://victorabreu.dev)">   \<img src="[https://img.shields.io/badge/WEBSITE-635BFF?style=flat-square&logo=googlechrome&logoColor=white](https://img.shields.io/badge/WEBSITE-635BFF?style=flat-square\&logo=googlechrome\&logoColor=white)" /> \</a> \<a href="[https://github.com/aalevictor](https://github.com/aalevictor)">   \<img src="[https://img.shields.io/badge/GITHUB-25243A?style=flat-square&logo=github&logoColor=B9ACFF](https://img.shields.io/badge/GITHUB-25243A?style=flat-square\&logo=github\&logoColor=B9ACFF)" /> \</a>
+
+\<br/>\<br/>
+
+\<img src="[https://komarev.com/ghpvc/?username=aalevictor&style=flat-square&color=635BFF&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=aalevictor\&style=flat-square\&color=635BFF\&label=PROFILE+VIEWS)" />
+
+\<br/>\<br/>
+
+\<sub>Some professional projects are proprietary. Their descriptions are limited to information that can be publicly shared; source code and confidential institutional details are not included.\</sub>
+
+\</div>
+
 
 -----------------------------------------------------------
 
