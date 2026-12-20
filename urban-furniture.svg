@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="270" viewBox="0 0 520 270" role="img" aria-label="Urban Furniture illustration">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101629"/><stop offset="1" stop-color="#25204E"/></linearGradient><pattern id="p" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#A99BFF" stroke-opacity=".08"/></pattern></defs>
+<rect width="520" height="270" rx="18" fill="url(#g)"/><rect width="520" height="270" rx="18" fill="url(#p)"/>
+<circle cx="420" cy="65" r="95" fill="#8B7CFF" opacity=".08"/>
+<path d="M80 250V145h90v105M190 250V95h105v155M315 250V165h78v85" fill="none" stroke="#BDB4FF" stroke-width="7" opacity=".9"/>
+                   <path d="M95 170h60M205 125h75M205 160h75M205 195h75" stroke="#8B7CFF" stroke-width="5"/>
+                   <path d="M60 255H420" stroke="#8B7CFF" stroke-width="3"/>
+<text x="34" y="42" fill="#BDB4FF" font-family="Arial,sans-serif" font-size="12" letter-spacing="2">PUBLIC-SECTOR PLATFORM</text>
+<text x="34" y="245" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="21" font-weight="700">Urban Furniture</text>
+</svg>
