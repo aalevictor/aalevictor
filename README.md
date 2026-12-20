@@ -17,7 +17,7 @@
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="profile/dark/title-availability.svg"><img src="profile/light/title-availability.svg" alt="01 / Availability" width="100%"/></picture></h2>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/dark/availability.svg"><img src="profile/light/availability.svg" alt="Open to remote full-time roles with EU-friendly hours, hybrid in Zaragoza from Q1 2028, no visa sponsorship needed (family member of an EU citizen). Portuguese native, English fluent, Spanish intermediate." width="100%"/></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/dark/availability.svg"><img src="profile/light/availability.svg" alt="Open to remote full-time roles and freelance projects with working hours compatible with Europe. Based in São Paulo, UTC-3. Portuguese native, English advanced, Spanish intermediate." width="100%"/></picture>
 </p>
 
 <p align="center">
@@ -71,7 +71,7 @@ Senior back-end and full-stack developer, building software professionally since
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="profile/dark/title-contact.svg"><img src="profile/light/title-contact.svg" alt="07 / Contact" width="100%"/></picture></h2>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/dark/contact.svg"><img src="profile/light/contact.svg" alt="Let's talk. amabreu.victor@gmail.com, linkedin.com/in/aalevictor, victorabreu.dev" width="100%"/></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/dark/contact.svg"><img src="profile/light/contact.svg" alt="Let's talk. Open to remote roles worldwide. amabreu.victor@gmail.com, linkedin.com/in/aalevictor, victorabreu.dev" width="100%"/></picture>
 </p>
 
 <details>
@@ -84,7 +84,7 @@ Trabajo con **Node.js, TypeScript, NestJS, React y Next.js**, y lidero técnicam
 
 - 💼 Busco: trabajo **remoto** con horario compatible con la UE (hoy como autónomo/B2B desde Brasil) e **híbrido en Zaragoza** a partir del primer trimestre de 2028.
 - 🪪 **No necesito patrocinio de visado**: me trasladaré como familiar de ciudadano de la UE.
-- 🗣️ Portugués (nativo), inglés (fluido), español (intermedio, en mejora).
+- 🗣️ Portugués (nativo), inglés (avanzado), español (intermedio, en mejora).
 - 🕒 UTC−3: entre 4 y 5 horas de diferencia con España.
 
 [LinkedIn](https://www.linkedin.com/in/aalevictor) · [victorabreu.dev](https://victorabreu.dev)
