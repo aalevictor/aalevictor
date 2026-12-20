@@ -17,7 +17,7 @@
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="profile/dark/title-availability.svg"><img src="profile/light/title-availability.svg" alt="01 / Availability" width="100%"/></picture></h2>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/dark/availability.svg"><img src="profile/light/availability.svg" alt="Open to remote full-time roles and freelance projects with working hours compatible with Europe. Based in São Paulo, UTC-3. Portuguese native, English advanced, Spanish intermediate." width="100%"/></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/dark/availability.svg"><img src="profile/light/availability.svg" alt="Open to remote full-time roles and freelance projects with working hours compatible with Europe. Based in São Paulo, UTC-3. Relocation to Spain: available before Q1 2028 with visa sponsorship, no sponsorship needed from Q1 2028. Portuguese native, English advanced, Spanish intermediate." width="100%"/></picture>
 </p>
 
 <p align="center">
@@ -82,8 +82,8 @@ Senior back-end and full-stack developer, building software professionally since
 **Victor Abreu: desarrollador back-end y full-stack Senior, programando profesionalmente desde 2017.**
 Trabajo con **Node.js, TypeScript, NestJS, React y Next.js**, y lidero técnicamente a cinco becarios en la Secretaría Municipal de Urbanismo y Licencias de São Paulo, donde construí desde cero el sistema *Outorga Onerosa*. Cursando un posgrado en **Ingeniería de Datos**.
 
-- 💼 Busco: trabajo **remoto** con horario compatible con la UE (hoy como autónomo/B2B desde Brasil) e **híbrido en Zaragoza** a partir del primer trimestre de 2028.
-- 🪪 **No necesito patrocinio de visado**: me trasladaré como familiar de ciudadano de la UE.
+- 💼 Busco: trabajo **remoto** con horario compatible con la UE (autónomo/B2B desde Brasil o contrato) o **híbrido en Zaragoza**.
+- 🪪 **Traslado a España (Zaragoza)**: disponible para trasladarme **antes del primer trimestre de 2028 con patrocinio de visado**; **a partir del primer trimestre de 2028 no necesito patrocinio de visado** (familiar de ciudadano de la UE).
 - 🗣️ Portugués (nativo), inglés (avanzado), español (intermedio, en mejora).
 - 🕒 UTC−3: entre 4 y 5 horas de diferencia con España.
 
