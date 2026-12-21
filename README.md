@@ -5,7 +5,7 @@
 -->
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/dark/header.svg"><img src="profile/light/header.svg" alt="victor abreu: Senior Back-end and Full-Stack Developer" width="100%"/></picture>
+  <picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="profile/dark-m/header.svg"><source media="(max-width: 600px)" srcset="profile/light-m/header.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/dark/header.svg"><img src="profile/light/header.svg" alt="victor abreu: Senior Back-end and Full-Stack Developer" width="100%"/></picture>
 </p>
 
 <p align="center">
@@ -14,19 +14,17 @@
   <a href="https://victorabreu.dev/cv"><img src="https://img.shields.io/badge/R%C3%89SUM%C3%89-PDF-FCC06A?style=for-the-badge&labelColor=FCC06A&color=FCC06A&logoColor=0E0E10" alt="Resume (PDF)"/></a>
 </p>
 
-<h2><picture><source media="(prefers-color-scheme: dark)" srcset="profile/dark/title-availability.svg"><img src="profile/light/title-availability.svg" alt="01 / Availability" width="100%"/></picture></h2>
+<h2><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="profile/dark-m/title-availability.svg"><source media="(max-width: 600px)" srcset="profile/light-m/title-availability.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/dark/title-availability.svg"><img src="profile/light/title-availability.svg" alt="01 / Availability" width="100%"/></picture></h2>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/dark/availability.svg"><img src="profile/light/availability.svg" alt="Open to remote full-time roles and freelance projects with working hours compatible with Europe. Based in São Paulo, UTC-3. Relocation to Spain: available before Q1 2028 with visa sponsorship, no sponsorship needed from Q1 2028. Portuguese native, English advanced, Spanish intermediate." width="100%"/></picture>
+  <picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="profile/dark-m/availability.svg"><source media="(max-width: 600px)" srcset="profile/light-m/availability.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/dark/availability.svg"><img src="profile/light/availability.svg" alt="Open to remote full-time roles and freelance projects with working hours compatible with Europe. Based in São Paulo, UTC-3. Relocation to Spain: available before Q1 2028 with visa sponsorship, no sponsorship needed from Q1 2028. Portuguese native, English advanced, Spanish intermediate." width="100%"/></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/dark/tile-years.svg"><img src="profile/light/tile-years.svg" alt="9+ years shipping production code" width="32%"/></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/dark/tile-mentor.svg"><img src="profile/light/tile-mentor.svg" alt="5 developers mentored" width="32%"/></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/dark/tile-tz.svg"><img src="profile/light/tile-tz.svg" alt="UTC-3, 4 to 5 hours behind Spain" width="32%"/></picture>
+  <picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="profile/dark-m/tiles.svg"><source media="(max-width: 600px)" srcset="profile/light-m/tiles.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/dark/tiles.svg"><img src="profile/light/tiles.svg" alt="9+ years shipping production code. 5 developers mentored. UTC-3, 4 to 5 hours behind Spain." width="100%"/></picture>
 </p>
 
-<h2><picture><source media="(prefers-color-scheme: dark)" srcset="profile/dark/title-about.svg"><img src="profile/light/title-about.svg" alt="02 / About" width="100%"/></picture></h2>
+<h2><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="profile/dark-m/title-about.svg"><source media="(max-width: 600px)" srcset="profile/light-m/title-about.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/dark/title-about.svg"><img src="profile/light/title-about.svg" alt="02 / About" width="100%"/></picture></h2>
 
 Senior back-end and full-stack developer, building software professionally since **2017**. I turn business requirements into web applications and own delivery from analysis to production: technical decisions, implementation, testing and solving problems in production.
 
@@ -38,40 +36,37 @@ Senior back-end and full-stack developer, building software professionally since
 
 <!-- TODO (when you have them): add 1 real number to the Outorga bullet (processes/year, users, R$ handled, time saved). -->
 
-<h2><picture><source media="(prefers-color-scheme: dark)" srcset="profile/dark/title-work.svg"><img src="profile/light/title-work.svg" alt="03 / Selected work" width="100%"/></picture></h2>
+<h2><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="profile/dark-m/title-work.svg"><source media="(max-width: 600px)" srcset="profile/light-m/title-work.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/dark/title-work.svg"><img src="profile/light/title-work.svg" alt="03 / Selected work" width="100%"/></picture></h2>
 
 <p align="center">
-  <a href="https://victorabreu.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/dark/project-outorga.svg"><img src="profile/light/project-outorga.svg" alt="Outorga Onerosa: municipal platform for the consideration on additional building rights, built from scratch" width="49%"/></picture></a>
-  <a href="https://victorabreu.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/dark/project-elections.svg"><img src="profile/light/project-elections.svg" alt="Municipal Elections: web systems for municipal council elections (AIU, OUCAB)" width="49%"/></picture></a>
-  <a href="https://victorabreu.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/dark/project-furniture.svg"><img src="profile/light/project-furniture.svg" alt="Urban Furniture Contest: digital platform for the 2026 competition" width="49%"/></picture></a>
-  <a href="https://victorabreu.dev/projetos/cithara"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/dark/project-cithara.svg"><img src="profile/light/project-cithara.svg" alt="Cithara: SaaS for worship ministries. Node.js, TypeScript, React, Next.js, PostgreSQL" width="49%"/></picture></a>
+  <a href="https://victorabreu.dev"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="profile/dark-m/work.svg"><source media="(max-width: 600px)" srcset="profile/light-m/work.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/dark/work.svg"><img src="profile/light/work.svg" alt="Selected work: Outorga Onerosa (municipal platform for the consideration on additional building rights), Municipal Elections (AIU, OUCAB), Urban Furniture Contest 2026, Cithara (SaaS for worship ministries)" width="100%"/></picture></a>
 </p>
 
-<sub>🔒 The public-sector systems are proprietary, so they are described at the architecture and impact level and no code is shared.</sub>
+<sub>🔒 The public-sector systems are proprietary, so they are described at the architecture and impact level and no code is shared. Cithara is live at [victorabreu.dev/projetos/cithara](https://victorabreu.dev/projetos/cithara).</sub>
 
-<h2><picture><source media="(prefers-color-scheme: dark)" srcset="profile/dark/title-stack.svg"><img src="profile/light/title-stack.svg" alt="04 / Stack" width="100%"/></picture></h2>
+<h2><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="profile/dark-m/title-stack.svg"><source media="(max-width: 600px)" srcset="profile/light-m/title-stack.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/dark/title-stack.svg"><img src="profile/light/title-stack.svg" alt="04 / Stack" width="100%"/></picture></h2>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/dark/stack.svg"><img src="profile/light/stack.svg" alt="Stack: Node.js, NestJS, Django, TypeScript, JavaScript, PHP, Python, SQL, React, Next.js, Vite, Vue.js, Tailwind CSS, PostgreSQL, MySQL, MongoDB, Prisma, Docker, Nginx, Linux, GitHub Actions, AWS, Google Cloud, Vercel, Jest, Playwright, AI-assisted development, MCP, data engineering" width="100%"/></picture>
+  <picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="profile/dark-m/stack.svg"><source media="(max-width: 600px)" srcset="profile/light-m/stack.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/dark/stack.svg"><img src="profile/light/stack.svg" alt="Stack: Node.js, NestJS, Django, TypeScript, JavaScript, PHP, Python, SQL, React, Next.js, Vite, Vue.js, Tailwind CSS, PostgreSQL, MySQL, MongoDB, Prisma, Docker, Nginx, Linux, GitHub Actions, AWS, Google Cloud, Vercel, Jest, Playwright, AI-assisted development, MCP, data engineering" width="100%"/></picture>
 </p>
 
-<h2><picture><source media="(prefers-color-scheme: dark)" srcset="profile/dark/title-experience.svg"><img src="profile/light/title-experience.svg" alt="05 / Experience" width="100%"/></picture></h2>
+<h2><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="profile/dark-m/title-experience.svg"><source media="(max-width: 600px)" srcset="profile/light-m/title-experience.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/dark/title-experience.svg"><img src="profile/light/title-experience.svg" alt="05 / Experience" width="100%"/></picture></h2>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/dark/experience.svg"><img src="profile/light/experience.svg" alt="Experience: SMUL São Paulo (2023 to now), Estrela10 (2023), HAPOLO (2022), LIT Inteligência e Tecnologia (2017 to 2021)" width="100%"/></picture>
+  <picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="profile/dark-m/experience.svg"><source media="(max-width: 600px)" srcset="profile/light-m/experience.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/dark/experience.svg"><img src="profile/light/experience.svg" alt="Experience: SMUL São Paulo (2023 to now), Estrela10 (2023), HAPOLO (2022), LIT Inteligência e Tecnologia (2017 to 2021)" width="100%"/></picture>
 </p>
 
-<h2><picture><source media="(prefers-color-scheme: dark)" srcset="profile/dark/title-activity.svg"><img src="profile/light/title-activity.svg" alt="06 / Activity" width="100%"/></picture></h2>
+<h2><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="profile/dark-m/title-activity.svg"><source media="(max-width: 600px)" srcset="profile/light-m/title-activity.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/dark/title-activity.svg"><img src="profile/light/title-activity.svg" alt="06 / Activity" width="100%"/></picture></h2>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=aalevictor&show_icons=true&hide_border=true&border_radius=28&bg_color=1A1A1D&title_color=F4F4F4&text_color=B9B9C2&icon_color=A8A8F0"><img height="165" src="https://github-readme-stats.vercel.app/api?username=aalevictor&show_icons=true&hide_border=true&border_radius=28&bg_color=F4F4F4&title_color=0E0E10&text_color=55525A&icon_color=6B6BC4" alt="GitHub stats"/></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=aalevictor&layout=compact&langs_count=6&hide_border=true&border_radius=28&bg_color=1A1A1D&title_color=F4F4F4&text_color=B9B9C2&icon_color=A8A8F0"><img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aalevictor&layout=compact&langs_count=6&hide_border=true&border_radius=28&bg_color=F4F4F4&title_color=0E0E10&text_color=55525A&icon_color=6B6BC4" alt="Most used languages"/></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=aalevictor&show_icons=true&hide_border=true&border_radius=28&bg_color=1A1A1D&title_color=F4F4F4&text_color=B9B9C2&icon_color=A8A8F0"><img width="48%" src="https://github-readme-stats.vercel.app/api?username=aalevictor&show_icons=true&hide_border=true&border_radius=28&bg_color=F4F4F4&title_color=0E0E10&text_color=55525A&icon_color=6B6BC4" alt="GitHub stats"/></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=aalevictor&layout=compact&langs_count=6&hide_border=true&border_radius=28&bg_color=1A1A1D&title_color=F4F4F4&text_color=B9B9C2&icon_color=A8A8F0"><img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aalevictor&layout=compact&langs_count=6&hide_border=true&border_radius=28&bg_color=F4F4F4&title_color=0E0E10&text_color=55525A&icon_color=6B6BC4" alt="Most used languages"/></picture>
 </p>
 
-<h2><picture><source media="(prefers-color-scheme: dark)" srcset="profile/dark/title-contact.svg"><img src="profile/light/title-contact.svg" alt="07 / Contact" width="100%"/></picture></h2>
+<h2><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="profile/dark-m/title-contact.svg"><source media="(max-width: 600px)" srcset="profile/light-m/title-contact.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/dark/title-contact.svg"><img src="profile/light/title-contact.svg" alt="07 / Contact" width="100%"/></picture></h2>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/dark/contact.svg"><img src="profile/light/contact.svg" alt="Let's talk. Open to remote roles worldwide. amabreu.victor@gmail.com, linkedin.com/in/aalevictor, victorabreu.dev" width="100%"/></picture>
+  <picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="profile/dark-m/contact.svg"><source media="(max-width: 600px)" srcset="profile/light-m/contact.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/dark/contact.svg"><img src="profile/light/contact.svg" alt="Let's talk. Open to remote roles worldwide. amabreu.victor@gmail.com, linkedin.com/in/aalevictor, victorabreu.dev" width="100%"/></picture>
 </p>
 
 <details>
@@ -92,5 +87,5 @@ Trabajo con **Node.js, TypeScript, NestJS, React y Next.js**, y lidero técnicam
 </details>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/dark/footer.svg"><img src="profile/light/footer.svg" alt="Thanks for stopping by, gracias, obrigado" width="100%"/></picture>
+  <picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="profile/dark-m/footer.svg"><source media="(max-width: 600px)" srcset="profile/light-m/footer.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/dark/footer.svg"><img src="profile/light/footer.svg" alt="Thanks for stopping by, gracias, obrigado" width="100%"/></picture>
 </p>
